@@ -1,0 +1,19 @@
+[
+  { "name": "AIIMS Delhi", "type": "Hospital", "lat": 28.5672, "lng": 77.2100 },
+  { "name": "Safdarjung Hospital", "type": "Hospital", "lat": 28.5679, "lng": 77.2060 },
+  { "name": "Ram Manohar Lohia Hospital", "type": "Hospital", "lat": 28.6259, "lng": 77.2011 },
+  { "name": "Lok Nayak Hospital", "type": "Hospital", "lat": 28.6403, "lng": 77.2372 },
+  { "name": "Max Hospital Saket", "type": "Hospital", "lat": 28.5273, "lng": 77.2098 },
+
+  { "name": "Connaught Place Police Station", "type": "Police Station", "lat": 28.6315, "lng": 77.2167 },
+  { "name": "Hauz Khas Police Station", "type": "Police Station", "lat": 28.5494, "lng": 77.2001 },
+  { "name": "Karol Bagh Police Station", "type": "Police Station", "lat": 28.6519, "lng": 77.1907 },
+  { "name": "Lajpat Nagar Police Station", "type": "Police Station", "lat": 28.5677, "lng": 77.2431 },
+  { "name": "Saket Police Station", "type": "Police Station", "lat": 28.5245, "lng": 77.2066 },
+
+  { "name": "Connaught Place Fire Station", "type": "Fire Station", "lat": 28.6329, "lng": 77.2195 },
+  { "name": "Hauz Khas Fire Station", "type": "Fire Station", "lat": 28.5535, "lng": 77.1998 },
+  { "name": "Karol Bagh Fire Station", "type": "Fire Station", "lat": 28.6512, "lng": 77.1889 },
+  { "name": "Defence Colony Fire Station", "type": "Fire Station", "lat": 28.5730, "lng": 77.2294 },
+  { "name": "Saket Fire Station", "type": "Fire Station", "lat": 28.5219, "lng": 77.2080 }
+]
